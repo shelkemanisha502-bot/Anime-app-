@@ -1,0 +1,5 @@
+{
+  "name": "AnimeVideoGen",
+  "description": "Convert and reimagine your videos in anime style using Google Veo. Supports extending videos to over 1 minute.",
+  "requestFramePermissions": []
+}
